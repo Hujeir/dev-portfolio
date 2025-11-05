@@ -10,7 +10,24 @@
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
-    <%= yield %>
+   <body>
+    <header>
+      <h1>Mohammad Hujeir Portfolio</h1>
+      <nav>
+        <%= link_to "Home", root_path %> |
+        <%= link_to "About", about_path %> |
+        <%= link_to "Work", work_path %>
+      </nav>
+      <hr>
+    </header>
+
+    <main>
+      <%= yield %>
+    </main>
+
+    <footer>
+      <hr>
+      <p>&copy; <%= Time.current.year %> Mohammad Hujeir. All rights reserved.</p>
+    </footer>
   </body>
 </html>

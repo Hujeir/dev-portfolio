@@ -1,2 +1,46 @@
-<h1>Pages#home</h1>
-<p>Find me in app/views/pages/home.html.erb</p>
+<div class="home-container">
+  <section class="intro">
+    <img src="<%= asset_path('mohammad.jpg') %>" alt="Profile photo of Mohammad Hujeir" class="profile-photo">
+
+    <h1>Welcome to My Developer Portfolio</h1>
+
+    <p>Hi, I’m <strong>Mohammad Samir Hujeir</strong>, a passionate and creative developer based in <strong>Arlington, TN</strong>. 
+    I’m currently studying <strong>Computer Science</strong> at the <strong>University of Memphis</strong> and love exploring how technology 
+    connects people and simplifies daily life.</p>
+
+    <p>My journey into programming started with curiosity and turned into a full-time passion — whether it’s building small 
+    automation scripts, creating web apps, or exploring new cloud technologies. I’m skilled in <strong>Ruby on Rails</strong>, 
+    <strong>Python</strong>, <strong>database management</strong>, and <strong>Google Cloud</strong>, and I’m always working to expand my 
+    technical toolkit.</p>
+
+    <p>I believe in building real solutions — not just code. My long-term goal isn’t just to work for a company, but to 
+    <strong>create my own app</strong> in the future — something meaningful that solves everyday problems in a creative way.</p>
+  </section>
+
+  <section class="projects-summary">
+    <h2>What I’ve Built So Far</h2>
+    <p>I’ve had the chance to collaborate with a team to build a <strong>social media platform for food lovers</strong>, 
+    where users could share recipes, reviews, and pictures. More recently, I developed a 
+    <strong>Clock-In/Clock-Out web application</strong> for employees to track work hours easily and efficiently — built entirely 
+    from scratch using <strong>Ruby</strong> and <strong>database-driven logic</strong>.</p>
+
+    <p>These projects have taught me how to combine creativity with structure — turning ideas into something tangible 
+    that people can actually use.</p>
+  </section>
+
+  <section class="contact-info">
+    <h2>Let’s Connect</h2>
+    <p>Email: <a href="mailto:m.hujeir@outlook.com">m.hujeir@outlook.com</a></p>
+    <p>Phone: (901) 487-6975</p>
+
+    <p>
+      <a href="https://www.linkedin.com/in/mohammad-hujeir-4a5182176/" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/mhujeir" target="_blank">GitHub</a>
+    </p>
+
+    <nav class="nav-links">
+      <%= link_to "About", about_path %> |
+      <%= link_to "Work", work_path %>
+    </nav>
+  </section>
+</div>

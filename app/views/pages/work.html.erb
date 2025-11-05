@@ -1,2 +1,19 @@
-<h1>Pages#work</h1>
-<p>Find me in app/views/pages/work.html.erb</p>
+<div class="work-container">
+  <h1>My Projects</h1>
+
+  <p class="intro">
+    Here are some of the projects I’ve worked on — a mix of academic, personal, and collaborative efforts that helped me grow as a developer and problem solver.
+  </p>
+
+  <% @projects.each do |project| %>
+    <div class="project-card">
+      <h2><%= project[:title] %></h2>
+      <p><%= project[:description] %></p>
+      <p><strong>Technologies Used:</strong> <%= project[:technologies] %></p>
+    </div>
+  <% end %>
+
+  <nav class="nav-links">
+    <%= link_to "Back to Home", root_path %>
+  </nav>
+</div>
